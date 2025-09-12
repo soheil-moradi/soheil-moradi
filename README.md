@@ -1,8 +1,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Welcome!&animation=fadeIn"/>
 </p>
+
 # 💫 About Me:
-🔭 I’m currently working on SysOps<br>🌱 I’m currently learning K8S
+🔭 I’m currently working as SysOps<br>🌱 I’m currently learning K8S
 
 
 ## 🌐 Socials:
