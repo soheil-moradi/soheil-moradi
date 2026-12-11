@@ -1,58 +1,31 @@
-# Hi there, I'm Soheil Moradi 👋
+# Hi, I'm Soheil Moradi
 
-### **DevSecOps & Infrastructure Engineer** | 8+ Years Experience
-📍 Tehran, Iran | ✉️ 19moradi.soheil@gmail.com | 💼 [LinkedIn](https://linkedin.com/in/soheilmoradi19)
+**Senior Infrastructure Engineer | Linux, DevOps & Automation**
 
----
+I work across Linux systems, enterprise infrastructure, virtualization, networking, automation, observability, and security-focused DevOps. My focus is practical, maintainable engineering for self-hosted and restricted-network environments.
 
-## 🚀 About Me
+## Core areas
 
-Experienced **DevSecOps & Infrastructure Engineer** with over 8 years of hands-on expertise in hybrid infrastructure operations, platform automation, high-availability architecture, and cybersecurity. 
+- **Systems & infrastructure:** Linux, VMware vSphere, storage, backup, networking
+- **Automation:** Terraform, OpenTofu, Ansible, Python scripting, REST APIs
+- **Software delivery:** GitLab CI/CD, Docker, Nexus, Harbor, GitHub Actions
+- **Observability:** Prometheus, Zabbix, Grafana, VictoriaMetrics, Alertmanager
+- **Security:** Linux hardening, firewall administration, VPNs, identity and access management
 
-* 🛠️ **Core Focus:** Infrastructure as Code (IaC), CI/CD Automation, Observability, DBRE & Enterprise Security.
-* 🌐 **Scale:** Managed hybrid environments with 200+ bare-metal & virtual servers for mission-critical Big Data workloads.
-* 🔒 **Security Mindset:** Combines strong system administration with penetration testing background & NIST framework alignment.
+## Selected projects
 
----
+| Project | Focus | Scope |
+|---|---|---|
+| [Terraform vSphere VM](https://github.com/soheil-moradi/terraform-vsphere-vm) | Automated VM provisioning | Generic VM provisioning implementation |
+| [Telemetry Foundry](https://github.com/soheil-moradi/telemetry-foundry) | Self-hosted observability | Generic self-hosted stack |
+| [ArrayGuard](https://github.com/soheil-moradi/arrayguard) | Read-only RAID diagnostics | Diagnostics prototype |
+| [Kubeadm Platform Ansible](https://github.com/soheil-moradi/Kubeadm-Platform-Ansible) | Kubernetes automation and GitOps | Lab / development |
+| [Nexus as Code](https://github.com/soheil-moradi/nexus-as-code) | Python and API-based repository automation | Development |
+| [Packer Golden Images](https://github.com/soheil-moradi/packer-vsphere-golden-images) | Automated Linux image configuration | Lab / development |
 
-## 🛠️ Tech Stack & Tooling
+I am developing my Kubernetes, Helm and GitOps expertise through hands-on projects. I aim to distinguish documented capabilities, automated checks and real deployment evidence, and keep public projects generic and free of confidential environment details.
 
-**Automation & IaC:**  
-`Terraform` | `OpenTofu` | `Ansible` | `Docker` | `GitLab CI/CD` | `GitHub Actions` | `Python` | `Bash`
+## Connect
 
-**Infrastructure & Virtualization:**  
-`Linux (RHEL/Ubuntu)` | `VMware vCenter` | `Bare Metal (Dell/HP)` | `Active Directory` | `Microsoft Exchange`
-
-**Observability & High Availability:**  
-`Prometheus` | `Grafana` | `VictoriaMetrics` | `Zabbix` | `Patroni` | `etcd` | `HAProxy` | `Keepalived`
-
-**Security & Networking:**  
-`NIST Framework` | `Vulnerability Assessment` | `OpenVAS` | `OWASP Top 10` | `FortiGate` | `MikroTik`
-
----
-
-## 🌟 Featured Infrastructure Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 📊 **[telemetry-foundry](https://github.com/soheil-moradi/telemetry-foundry)** | Production-ready multi-layer observability platform with automated CI/CD deployment. | `Prometheus` `Grafana` `VictoriaMetrics` `Nginx` `Docker` |
-| 🐍 **[nexus-as-code](https://github.com/soheil-moradi/nexus-as-code)** | Enterprise Nexus 3 IaC automation tool built with modular Python architecture. | `Python` `YAML` `REST API` `GitHub Actions` |
-| 🗄️ **[Postgresql-HA-Ansible](https://github.com/soheil-moradi/Postgresql-HA-Ansible)** | Enterprise High-Availability PostgreSQL Cluster with Zero-Downtime failover and automated OS/DB hardening. | `Ansible` `Patroni` `etcd` `HAProxy` `PostgreSQL` |
-| ☁️ **[vCenter Provisioning](https://github.com/soheil-moradi/Create-VM-in-vCenter-with-tofu-terraform)** | Automated VMware vCenter VM provisioning framework with OpenTofu and Terraform. | `OpenTofu` `Terraform` `VMware` `vCenter` |
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=soheil-moradi&show_icons=true&theme=tokyonight&cache_seconds=1800" alt="Soheil's GitHub Stats" width="420" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=soheil-moradi&layout=compact&theme=tokyonight&hide=html,css&cache_seconds=1800" alt="Top Languages" width="420" />
-</p>
-
----
-
-📫 **How to reach me:**
-* Email: [19moradi.soheil@gmail.com](mailto:19moradi.soheil@gmail.com)
-* LinkedIn: [linkedin.com/in/soheilmoradi19](https://linkedin.com/in/soheilmoradi19)
+- [LinkedIn](https://linkedin.com/in/soheilmoradi19)
+- Open to infrastructure, DevOps and reliability engineering opportunities in Japan.
